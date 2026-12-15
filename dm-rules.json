@@ -1,0 +1,13 @@
+{
+  "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link) or caption (a phrase from a post not published yet), keyword, message, optional until (YYYY-MM-DD), publicReply (default true), note. A post with no rule is never touched. Do not delete this branch.",
+  "rules": [
+    {
+      "brand": "tll",
+      "caption": "Swipe till one feels a bit too familiar",
+      "keyword": "ask",
+      "message": "Hey! Thanks for asking. Everything's on the site, with prices:\n\nBrand: thelonglunch.studio/branding\nWebsite: thelonglunch.studio/websites\nAI systems: thelonglunch.studio/ai-automation\nTraining: thelonglunch.studio/training\n\nNot sure which one you need? Book a free 15-minute call with me and I'll tell you where I'd start: thelonglunch.studio/book",
+      "until": "2027-01-31",
+      "note": "services carousel, Wed 16 Dec"
+    }
+  ]
+}
