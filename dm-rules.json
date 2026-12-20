@@ -1,6 +1,23 @@
 {
- "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), note. A post with no rule is never touched. Do not delete this branch.",
+ "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link, or \"*\" for every post of that brand) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), note. A post with no rule is never touched. Do not delete this branch.",
  "rules": [
+  {
+   "brand": "tll",
+   "post": "*",
+   "keyword": "lunch",
+   "message": "Yay, hi! So happy you're here 🥂 Let's get you started.\n\nTell me a little about your business: what you do, and where you'd love it to be this time next year. I'll reply myself with where I'd begin.\n\nEvery package and price is on the site, so you can see exactly what you'd get (and even book it right there). Or grab a free 15-minute call with me 👇",
+   "buttons": [
+    {
+     "title": "Packages + prices",
+     "url": "https://thelonglunch.studio/services"
+    },
+    {
+     "title": "Book a free call",
+     "url": "https://thelonglunch.studio/book"
+    }
+   ],
+   "note": "EVERY TLL post (post '*'), from the new bio 'Comment LUNCH on any post to start' (Tamara 20 Dec). A post's own LUNCH rule would win on that post."
+  },
   {
    "brand": "tll",
    "caption": "A long lunch on a Tuesday, while your business keeps working",
