@@ -20,8 +20,8 @@ This policy covers the "ZBC Poster" Meta app, which Tamara Tayar uses to run her
 ## Your choices and data deletion
 
 - You can delete your comment or the message thread in Instagram at any time.
-- To ask us to delete any data about you, email hello@thelonglunch.studio, or send "delete my data" in a DM to any of the accounts above. We will confirm within 30 days.
+- To ask us to delete any data about you, email tamara@thelonglunch.studio, or send "delete my data" in a DM to any of the accounts above. We will confirm within 30 days.
 
 ## Contact
 
-Tamara Tayar, The Long Lunch. hello@thelonglunch.studio
+Tamara Tayar, The Long Lunch. tamara@thelonglunch.studio
