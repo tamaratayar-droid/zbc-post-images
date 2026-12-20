@@ -17,7 +17,8 @@
     }
    ],
    "note": "EVERY TLL post (post '*'), from the new bio 'Comment LUNCH on any post to start' (Tamara 20 Dec). A post's own LUNCH rule would win on that post.",
-   "opener": "Ooh, a lunch date! 🥂 Reply \"yes\" and I'll send you everything to get started."
+   "opener": "Ooh, a lunch date! 🥂 Reply \"yes\" and I'll send you everything to get started.",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -36,7 +37,8 @@
      "url": "https://thelonglunch.studio/book"
     }
    ],
-   "opener": "Yay, hi!! 🍸 So happy you asked. Reply \"yes\" and I'll send you everything, plus where I'd start for you!"
+   "opener": "Yay, hi!! 🍸 So happy you asked. Reply \"yes\" and I'll send you everything, plus where I'd start for you!",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -55,7 +57,8 @@
      "url": "https://thelonglunch.studio/book"
     }
    ],
-   "opener": "Ooh, decision time! 🍽️ Reply \"yes\" and I'll send you the quick version of all three."
+   "opener": "Ooh, decision time! 🍽️ Reply \"yes\" and I'll send you the quick version of all three.",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -70,7 +73,8 @@
      "url": "https://thelonglunch.studio/guides/get-found"
     }
    ],
-   "opener": "Ooh, you're about to be very findable 👀 Your guide is ready and waiting! Reply \"yes\" and it's yours."
+   "opener": "Ooh, you're about to be very findable 👀 Your guide is ready and waiting! Reply \"yes\" and it's yours.",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -89,7 +93,8 @@
      "url": "https://thelonglunch.studio/book"
     }
    ],
-   "opener": "Okay, brace yourself 🍸 These questions get personal (in the best way). Reply \"yes\" and I'll send all 20!"
+   "opener": "Okay, brace yourself 🍸 These questions get personal (in the best way). Reply \"yes\" and I'll send all 20!",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -108,7 +113,8 @@
      "url": "https://thelonglunch.studio/book"
     }
    ],
-   "opener": "Printer warming up! 🖨️ Reply \"yes\" and I'll send you all 20 questions."
+   "opener": "Printer warming up! 🖨️ Reply \"yes\" and I'll send you all 20 questions.",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -127,7 +133,8 @@
      "url": "https://thelonglunch.studio/book"
     }
    ],
-   "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!"
+   "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -146,7 +153,8 @@
     }
    ],
    "until": "2027-02-28",
-   "note": "One client Ep3 reel (HUMAN), Mon 21 Dec"
+   "note": "One client Ep3 reel (HUMAN), Mon 21 Dec",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -165,7 +173,8 @@
     }
    ],
    "until": "2027-02-28",
-   "note": "One client Ep4 reel (WOMBAT), Thu 24 Dec"
+   "note": "One client Ep4 reel (WOMBAT), Thu 24 Dec",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -180,7 +189,8 @@
     }
    ],
    "until": "2027-03-31",
-   "note": "One client finale reel (JANUARY), Thu 31 Dec"
+   "note": "One client finale reel (JANUARY), Thu 31 Dec",
+   "direct": true
   },
   {
    "brand": "tll",
@@ -199,7 +209,8 @@
     }
    ],
    "until": "2026-12-31",
-   "note": "Pause-to-win reel (DESSERT jackpot), Thu 24 Dec. Prize approved by Tamara 20 Dec."
+   "note": "Pause-to-win reel (DESSERT jackpot), Thu 24 Dec. Prize approved by Tamara 20 Dec.",
+   "direct": true
   }
  ]
 }
