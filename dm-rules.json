@@ -191,27 +191,6 @@
    "until": "2027-03-31",
    "note": "One client finale reel (JANUARY), Thu 31 Dec",
    "direct": true
-  },
-  {
-   "brand": "tll",
-   "caption": "pause the reel at the exact split second",
-   "keyword": "marmalade",
-   "opener": "You caught it!! 🍊 Reply \"yes\" and I'll send you your prize!",
-   "message": "MARMALADE it is, fastest thumbs in town! Your first quick AI automation is on me (worth $400), on top of any package you book by 31 December. Think enquiry replies, follow-ups or invoices that run themselves. Pick your package, or book a free 15-minute call and tell me which job you want gone 👇",
-   "buttons": [
-    {
-     "title": "See the packages",
-     "url": "https://thelonglunch.studio/services"
-    },
-    {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "until": "2026-12-31",
-   "note": "Pause-to-win reel (secret word, hidden comments), Thu 24 Dec. Prize approved by Tamara 20 Dec.",
-   "direct": true,
-   "hideComment": true
   }
  ]
 }
