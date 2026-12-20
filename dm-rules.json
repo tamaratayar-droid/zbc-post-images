@@ -127,6 +127,59 @@
     }
    ],
    "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!"
+  },
+  {
+   "brand": "tll",
+   "caption": "what to automate with ai in a small business (and what to keep)",
+   "keyword": "human",
+   "opener": "The robots can't have everything 🤖 Reply \"yes\" and I'll send you my full list!",
+   "message": "Here's my full list: what I hand to AI, and what I'd never let it touch 👇",
+   "buttons": [
+    {
+     "title": "Read the list",
+     "url": "https://thelonglunch.studio/writing/what-to-keep-human"
+    },
+    {
+     "title": "Book a free call",
+     "url": "https://thelonglunch.studio/book"
+    }
+   ],
+   "until": "2027-02-28",
+   "note": "One client Ep3 reel (HUMAN), Mon 21 Dec"
+  },
+  {
+   "brand": "tll",
+   "caption": "logo design with meaning: why this software company is a wombat",
+   "keyword": "wombat",
+   "opener": "Wombat fans unite 🐾 Reply \"yes\" and I'll send you the whole story!",
+   "message": "Here's the whole Sevio story: the five reasons it's a wombat, and how we got there 👇",
+   "buttons": [
+    {
+     "title": "See the case study",
+     "url": "https://thelonglunch.studio/case-studies/sevio"
+    },
+    {
+     "title": "Book a free call",
+     "url": "https://thelonglunch.studio/book"
+    }
+   ],
+   "until": "2027-02-28",
+   "note": "One client Ep4 reel (WOMBAT), Thu 24 Dec"
+  },
+  {
+   "brand": "tll",
+   "caption": "getting clients from instagram: my 16-day experiment",
+   "keyword": "january",
+   "opener": "New year, new brand? 🎉 Reply \"yes\" and I'll send you my calendar!",
+   "message": "Thank you for following along! Want to start the year with your brand? Grab a free 15 minutes with me 👇",
+   "buttons": [
+    {
+     "title": "Book a free call",
+     "url": "https://thelonglunch.studio/book"
+    }
+   ],
+   "until": "2027-03-31",
+   "note": "One client finale reel (JANUARY), Thu 31 Dec"
   }
  ]
 }
