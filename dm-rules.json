@@ -1,186 +1,189 @@
 {
- "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link, or \"*\" for every post of that brand) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), opener (the plain first DM; they reply, then get the message + buttons; must be unique per brand), note. A post with no rule is never touched. Do not delete this branch.",
- "rules": [
-  {
-   "brand": "tll",
-   "post": "*",
-   "keyword": "lunch",
-   "message": "Yay, hi! So happy you're here 🥂 Let's get you started.\n\nTell me a little about your business: what you do, and where you'd love it to be this time next year. I'll reply myself with where I'd begin.\n\nEvery package and price is on the site, so you can see exactly what you'd get (and even book it right there). Or grab a free 15-minute call with me 👇",
-   "buttons": [
+  "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link, or \"*\" for every post of that brand) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), opener (the plain first DM; they reply, then get the message + buttons; must be unique per brand), note. A post with no rule is never touched. Do not delete this branch.",
+  "rules": [
     {
-     "title": "Packages + prices",
-     "url": "https://thelonglunch.studio/services"
+      "brand": "tll",
+      "post": "*",
+      "keyword": "lunch",
+      "message": "Yay, hi! So happy you're here 🥂 Let's get you started.\n\nTell me a little about your business: what you do, and where you'd love it to be this time next year. I'll reply myself with where I'd begin.\n\nEvery package and price is on the site, so you can see exactly what you'd get (and even book it right there). Or grab a free 15-minute call with me 👇",
+      "buttons": [
+        {
+          "title": "Packages + prices",
+          "url": "https://thelonglunch.studio/services"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "note": "EVERY TLL post (post '*'), from the new bio 'Comment LUNCH on any post to start' (Tamara 20 Dec). A post's own LUNCH rule would win on that post.",
+      "opener": "Ooh, a lunch date! 🥂 Reply \"yes\" and I'll send you everything to get started."
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "note": "EVERY TLL post (post '*'), from the new bio 'Comment LUNCH on any post to start' (Tamara 20 Dec). A post's own LUNCH rule would win on that post.",
-   "opener": "Ooh, a lunch date! 🥂 Reply \"yes\" and I'll send you everything to get started."
-  },
-  {
-   "brand": "tll",
-   "caption": "A long lunch on a Tuesday, while your business keeps working",
-   "keyword": "ask",
-   "message": "Hey! So happy you asked 🍸 Tell me a bit about your business: what you do, and where you'd love it to be this time next year. I'll tell you where I'd begin.\n\nIf you'd like a look first, the brand, website, AI systems and training are all on the site. Or book a free 15-minute call with me 👇",
-   "until": "2027-01-31",
-   "note": "services carousel v7 (long lunch afternoon), Mon 21 Dec 19:00",
-   "buttons": [
-    {
-     "title": "See the services",
-     "url": "https://thelonglunch.studio/services"
+      "brand": "tll",
+      "caption": "A long lunch on a Tuesday, while your business keeps working",
+      "keyword": "ask",
+      "message": "Hey! So happy you asked 🍸 Tell me a bit about your business: what you do, and where you'd love it to be this time next year. I'll tell you where I'd begin.\n\nIf you'd like a look first, the brand, website, AI systems and training are all on the site. Or book a free 15-minute call with me 👇",
+      "until": "2027-01-31",
+      "note": "services carousel v7 (long lunch afternoon), Mon 21 Dec 19:00",
+      "buttons": [
+        {
+          "title": "See the services",
+          "url": "https://thelonglunch.studio/services"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "opener": "Yay, hi!! 🍸 So happy you asked. Reply \"yes\" and I'll send you everything, plus where I'd start for you!"
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "opener": "Yay, hi!! 🍸 So happy you asked. Reply \"yes\" and I'll send you everything, plus where I'd start for you!"
-  },
-  {
-   "brand": "tll",
-   "caption": "who each one is actually for",
-   "keyword": "which",
-   "message": "Hey! Happy to help you pick. Quick version:\n\nStarter ($2,500): your brand, set up in your own AI. Great if you're starting out.\nGrowth ($4,000): Starter plus a website and a way to turn enquiries into clients.\nOptimal ($4,500): Growth plus a content system that drafts your posts and emails in your voice.\n\nTell me a bit about your business and I'll tell you which one I'd pick, or book a free 15-minute call 👇",
-   "until": "2027-02-28",
-   "note": "packages carousel, Sun 20 Dec",
-   "buttons": [
-    {
-     "title": "See all three",
-     "url": "https://thelonglunch.studio/services"
+      "brand": "tll",
+      "caption": "who each one is actually for",
+      "keyword": "which",
+      "message": "Hey! Happy to help you pick. Quick version:\n\nStarter ($2,500): your brand, set up in your own AI. Great if you're starting out.\nGrowth ($4,000): Starter plus a website and a way to turn enquiries into clients.\nOptimal ($4,500): Growth plus a content system that drafts your posts and emails in your voice.\n\nTell me a bit about your business and I'll tell you which one I'd pick, or book a free 15-minute call 👇",
+      "until": "2027-02-28",
+      "note": "packages carousel, Sun 20 Dec",
+      "buttons": [
+        {
+          "title": "See all three",
+          "url": "https://thelonglunch.studio/services"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "opener": "Ooh, decision time! 🍽️ Reply \"yes\" and I'll send you the quick version of all three."
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "opener": "Ooh, decision time! 🍽️ Reply \"yes\" and I'll send you the quick version of all three."
-  },
-  {
-   "brand": "tll",
-   "caption": "nobody typed my name, and google found me anyway",
-   "keyword": "read",
-   "message": "Hey!! Here's the whole guide, every single check I ran on my own site, step by step 👇\n\nStart with the view-source test, it takes 30 seconds and it shocks everyone. If you get stuck on any step, just reply here and I'll help!",
-   "until": "2027-02-28",
-   "note": "get found carousel (READ), reposting Sat 19 Dec 20:00 Israel (18 Dec post deleted). Guide = TLL site /guides/get-found",
-   "buttons": [
-    {
-     "title": "Read the guide",
-     "url": "https://thelonglunch.studio/guides/get-found"
-    }
-   ],
-   "opener": "Ooh, you're about to be very findable 👀 Your guide is ready and waiting! Reply \"yes\" and it's yours."
-  },
-  {
-   "brand": "tll",
-   "caption": "who would it piss off in a bar",
-   "keyword": "bar",
-   "message": "Hey!! Here are all 20 questions I ask every founder, plus the push-backs I use when an answer is too safe 👇\n\nGive it about two hours in one go, and answer with a moment, not an opinion. Want me to ask you them myself? Book a free 15-minute call.",
-   "until": "2027-02-28",
-   "note": "bar question carousel (BAR), Fri 18 Dec. Guide PDF in Tamara's Drive, link-shared",
-   "buttons": [
-    {
-     "title": "Get the 20 questions",
-     "url": "https://drive.google.com/file/d/1Q9wzpDgQ8bAUpK0akKk78lbVPsxaT40v/view"
+      "brand": "tll",
+      "caption": "nobody typed my name, and google found me anyway",
+      "keyword": "read",
+      "message": "Hey!! Here's the whole guide, every single check I ran on my own site, step by step 👇\n\nStart with the view-source test, it takes 30 seconds and it shocks everyone. If you get stuck on any step, just reply here and I'll help!",
+      "until": "2027-02-28",
+      "note": "get found carousel (READ), reposting Sat 19 Dec 20:00 Israel (18 Dec post deleted). Guide = TLL site /guides/get-found",
+      "buttons": [
+        {
+          "title": "Read the guide",
+          "url": "https://thelonglunch.studio/guides/get-found"
+        }
+      ],
+      "opener": "Ooh, you're about to be very findable 👀 Your guide is ready and waiting! Reply \"yes\" and it's yours."
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "opener": "Okay, brace yourself 🍸 These questions get personal (in the best way). Reply \"yes\" and I'll send all 20!"
-  },
-  {
-   "brand": "tll",
-   "caption": "the 20 questions i ask every founder before i design a single thing",
-   "keyword": "pdf",
-   "message": "Hey!! Here's the printable version: all 20 questions I ask every founder, plus the push-backs I use when an answer is too safe 👇\n\nGive it about two hours in one go, and answer with a moment, not an opinion. Want me to ask you them myself? Book a free 15-minute call.",
-   "until": "2027-03-31",
-   "note": "20 questions guide post (PDF), Sat 26 Dec. Same Drive PDF as BAR",
-   "buttons": [
-    {
-     "title": "Get the 20 questions",
-     "url": "https://drive.google.com/file/d/1Q9wzpDgQ8bAUpK0akKk78lbVPsxaT40v/view"
+      "brand": "tll",
+      "caption": "who would it piss off in a bar",
+      "keyword": "bar",
+      "message": "Hey!! Here are all 20 questions I ask every founder, plus the push-backs I use when an answer is too safe 👇\n\nGive it about two hours in one go, and answer with a moment, not an opinion. Want me to ask you them myself? Book a free 15-minute call.",
+      "until": "2027-02-28",
+      "note": "bar question carousel (BAR), Fri 18 Dec. Guide PDF in Tamara's Drive, link-shared",
+      "buttons": [
+        {
+          "title": "Get the 20 questions",
+          "url": "https://drive.google.com/file/d/1Q9wzpDgQ8bAUpK0akKk78lbVPsxaT40v/view"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "opener": "Okay, brace yourself 🍸 These questions get personal (in the best way). Reply \"yes\" and I'll send all 20!"
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "opener": "Printer warming up! 🖨️ Reply \"yes\" and I'll send you all 20 questions."
-  },
-  {
-   "brand": "tll",
-   "caption": "how to write your brand's one-liner: ask your customers first",
-   "keyword": "questions",
-   "message": "Hey!! Here's the guide: the 6 questions I'd ask your customers, plus how to turn their exact words into your one-liner 👇\n\nStart with 3 people this week (no customers yet? the last person you helped counts!). Want me to do it with you? Book a free 15-minute call.",
-   "until": "2027-03-31",
-   "note": "One client Ep2 reel (QUESTIONS), Sat 19 Dec. Guide PDF in Tamara's Drive (needs link sharing on)",
-   "buttons": [
-    {
-     "title": "Open the guide",
-     "url": "https://drive.google.com/file/d/13JO-S9qJNFHQ-szWLTbVqFMJwRa8UsMY/view"
+      "brand": "tll",
+      "caption": "the 20 questions i ask every founder before i design a single thing",
+      "keyword": "pdf",
+      "message": "Hey!! Here's the printable version: all 20 questions I ask every founder, plus the push-backs I use when an answer is too safe 👇\n\nGive it about two hours in one go, and answer with a moment, not an opinion. Want me to ask you them myself? Book a free 15-minute call.",
+      "until": "2027-03-31",
+      "note": "20 questions guide post (PDF), Sat 26 Dec. Same Drive PDF as BAR",
+      "buttons": [
+        {
+          "title": "Get the 20 questions",
+          "url": "https://drive.google.com/file/d/1Q9wzpDgQ8bAUpK0akKk78lbVPsxaT40v/view"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "opener": "Printer warming up! 🖨️ Reply \"yes\" and I'll send you all 20 questions."
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!"
-  },
-  {
-   "brand": "tll",
-   "caption": "what to automate with ai in a small business (and what to keep)",
-   "keyword": "human",
-   "opener": "The robots can't have everything 🤖 Reply \"yes\" and I'll send you my full list!",
-   "message": "Here's my full list: what I hand to AI, and what I'd never let it touch 👇",
-   "buttons": [
-    {
-     "title": "Read the list",
-     "url": "https://thelonglunch.studio/writing/what-to-keep-human"
+      "brand": "tll",
+      "caption": "how to write your brand's one-liner: ask your customers first",
+      "keyword": "questions",
+      "message": "Hey!! Here's the guide: the 6 questions I'd ask your customers, plus how to turn their exact words into your one-liner 👇\n\nStart with 3 people this week (no customers yet? the last person you helped counts!). Want me to do it with you? Book a free 15-minute call.",
+      "until": "2027-03-31",
+      "note": "One client Ep2 reel (QUESTIONS), Sat 19 Dec. Guide PDF in Tamara's Drive (needs link sharing on)",
+      "buttons": [
+        {
+          "title": "Open the guide",
+          "url": "https://drive.google.com/file/d/13JO-S9qJNFHQ-szWLTbVqFMJwRa8UsMY/view"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!"
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "until": "2027-02-28",
-   "note": "One client Ep3 reel (HUMAN), Mon 21 Dec"
-  },
-  {
-   "brand": "tll",
-   "caption": "logo design with meaning: why this software company is a wombat",
-   "keyword": "wombat",
-   "opener": "Wombat fans unite 🐾 Reply \"yes\" and I'll send you the whole story!",
-   "message": "Here's the whole Sevio story: the five reasons it's a wombat, and how we got there 👇",
-   "buttons": [
-    {
-     "title": "See the case study",
-     "url": "https://thelonglunch.studio/case-studies/sevio"
+      "brand": "tll",
+      "caption": "what to automate with ai in a small business (and what to keep)",
+      "keyword": "human",
+      "opener": "The robots can't have everything 🤖 Reply \"yes\" and I'll send you my full list!",
+      "message": "Here's my full list: what I hand to AI, and what I'd never let it touch 👇",
+      "buttons": [
+        {
+          "title": "Read the list",
+          "url": "https://thelonglunch.studio/writing/what-to-keep-human"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "until": "2027-02-28",
+      "note": "One client Ep3 reel (HUMAN), Mon 21 Dec"
     },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "until": "2027-02-28",
-   "note": "One client Ep4 reel (WOMBAT), Thu 24 Dec"
-  },
-  {
-   "brand": "tll",
-   "caption": "getting clients from instagram: my 16-day experiment",
-   "keyword": "january",
-   "opener": "New year, new brand? 🎉 Reply \"yes\" and I'll send you a time to talk!",
-   "message": "Thank you for following along! Want to start the year with your brand? Grab a free 15 minutes with me 👇",
-   "buttons": [
+      "brand": "tll",
+      "caption": "logo design with meaning: why this software company is a wombat",
+      "keyword": "wombat",
+      "opener": "Wombat fans unite 🐾 Reply \"yes\" and I'll send you the whole story!",
+      "message": "Here's the whole Sevio story: the five reasons it's a wombat, and how we got there 👇",
+      "buttons": [
+        {
+          "title": "See the case study",
+          "url": "https://thelonglunch.studio/case-studies/sevio"
+        },
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "until": "2027-02-28",
+      "note": "One client Ep4 reel (WOMBAT), Thu 24 Dec"
+    },
     {
-     "title": "Book a free call",
-     "url": "https://thelonglunch.studio/book"
-    }
-   ],
-   "until": "2027-03-31",
-   "note": "One client finale reel (JANUARY), Thu 31 Dec"
-  }
- ]
-}
+      "brand": "tll",
+      "caption": "getting clients from instagram: my 16-day experiment",
+      "keyword": "january",
+      "opener": "New year, new brand? 🎉 Reply \"yes\" and I'll send you a time to talk!",
+      "message": "Thank you for following along! Want to start the year with your brand? Grab a free 15 minutes with me 👇",
+      "buttons": [
+        {
+          "title": "Book a free call",
+          "url": "https://thelonglunch.studio/book"
+        }
+      ],
+      "until": "2027-03-31",
+      "note": "One client finale reel (JANUARY), Thu 31 Dec"
+    },
+    {
+      "brand": "tll",
+      "caption": "small business goals for 2027: pause the reel",
+      "keyword": "dessert",
+      "opener": 
