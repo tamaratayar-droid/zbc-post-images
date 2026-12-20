@@ -1,5 +1,5 @@
 {
- "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link, or \"*\" for every post of that brand) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), note. A post with no rule is never touched. Do not delete this branch.",
+ "_readme": "Comment-to-DM rules for every brand's Instagram, read live by thelonglunch.studio/api/ig-poll every 5 minutes (no deploy needed). One rule per post: brand (tll, zbc, goodcall, manners), post (shortcode from the post link, or \"*\" for every post of that brand) or caption (a phrase from a post not published yet), keyword, message, buttons ([{title, url}], up to 3, title max 20 characters: links go on tappable buttons, since typed links are dead text in Message Requests), optional until (YYYY-MM-DD), publicReply (default true), opener (the plain first DM; they reply, then get the message + buttons; must be unique per brand), note. A post with no rule is never touched. Do not delete this branch.",
  "rules": [
   {
    "brand": "tll",
@@ -34,7 +34,8 @@
      "title": "Book a free call",
      "url": "https://thelonglunch.studio/book"
     }
-   ]
+   ],
+   "opener": "Yay, hi!! 🍸 So happy you asked. Reply \"yes\" and I'll send you everything, plus where I'd start for you!"
   },
   {
    "brand": "tll",
@@ -52,7 +53,8 @@
      "title": "Book a free call",
      "url": "https://thelonglunch.studio/book"
     }
-   ]
+   ],
+   "opener": "Ooh, decision time! 🍽️ Reply \"yes\" and I'll send you the quick version of all three."
   },
   {
    "brand": "tll",
@@ -66,7 +68,8 @@
      "title": "Read the guide",
      "url": "https://thelonglunch.studio/guides/get-found"
     }
-   ]
+   ],
+   "opener": "Ooh, you're about to be very findable 👀 Your guide is ready and waiting! Reply \"yes\" and it's yours."
   },
   {
    "brand": "tll",
@@ -84,7 +87,8 @@
      "title": "Book a free call",
      "url": "https://thelonglunch.studio/book"
     }
-   ]
+   ],
+   "opener": "Okay, brace yourself 🍸 These questions get personal (in the best way). Reply \"yes\" and I'll send all 20!"
   },
   {
    "brand": "tll",
@@ -102,7 +106,8 @@
      "title": "Book a free call",
      "url": "https://thelonglunch.studio/book"
     }
-   ]
+   ],
+   "opener": "Printer warming up! 🖨️ Reply \"yes\" and I'll send you all 20 questions."
   },
   {
    "brand": "tll",
@@ -120,7 +125,8 @@
      "title": "Book a free call",
      "url": "https://thelonglunch.studio/book"
     }
-   ]
+   ],
+   "opener": "Your customers are about to write your best line for you ✨ Reply \"yes\" and I'll send the guide!"
   }
  ]
 }
